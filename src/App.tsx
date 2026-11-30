@@ -59,18 +59,6 @@ function Navbar({ showLinks }: { showLinks: boolean }) {
   );
 }
 
-function Marquee() {
-  const row = Array.from({ length: 12 }, (_, i) => <span key={i}>PORTFOLIO ✦</span>);
-  return (
-    <div aria-hidden className="mt-24 overflow-hidden border-y border-white/10 py-3 text-[11px] tracking-[0.35em] text-zinc-600">
-      <div className="flex w-max animate-marquee whitespace-nowrap">
-        <div className="flex gap-12 pr-12">{row}</div>
-        <div className="flex gap-12 pr-12">{row}</div>
-      </div>
-    </div>
-  );
-}
-
 function ResumeButton({ className }: { className: string }) {
   return profile.resumeUrl ? (
     <a href={profile.resumeUrl} target="_blank" rel="noreferrer" className={className}><FileText size={16} /> Resume</a>
@@ -82,7 +70,7 @@ function ResumeButton({ className }: { className: string }) {
 function Hero() {
   const social = "rounded-full border border-white/15 p-2.5 text-zinc-300 transition-all duration-300 hover:bg-white/10 hover:text-white";
   return (
-    <section id="top" className="relative mx-auto grid max-w-page items-center gap-16 px-6 pb-24 pt-16 sm:px-8 sm:pb-36 sm:pt-24 lg:grid-cols-[1.5fr_1fr]">
+    <section id="top" className="relative mx-auto grid max-w-page items-center gap-16 px-6 pb-24 pt-32 sm:px-8 sm:pb-36 sm:pt-44 lg:grid-cols-[1.5fr_1fr]">
       <div className="pointer-events-none absolute inset-x-0 -top-14 h-96 bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.07),transparent_65%)]" />
       <div className="relative">
         <h1 className="text-6xl font-bold lowercase leading-[0.95] tracking-tighter sm:text-7xl lg:text-8xl" aria-label={profile.name}>
@@ -337,7 +325,6 @@ export default function App() {
       <Navbar showLinks={!notices} />
       {notices ? <Notices /> : (
         <main>
-          <Marquee />
           <Hero />
           <Experience />
           <Projects />
