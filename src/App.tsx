@@ -27,7 +27,7 @@ function Navbar({ showLinks }: { showLinks: boolean }) {
   return (
     <header className="fixed inset-x-0 top-4 z-50 flex flex-col items-center px-4">
       <nav className="flex h-12 w-full max-w-2xl items-center justify-between rounded-full border border-white/10 bg-white/[0.06] px-5 shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_10px_40px_-10px_rgba(0,0,0,0.8)] backdrop-blur-2xl">
-        <a href="#top" className="text-sm font-semibold lowercase tracking-tight">{profile.name.split(" ")[0]} <span className="text-zinc-500">✻</span></a>
+        <a href="#top" className="text-sm font-semibold tracking-tight">{profile.name.split(" ")[0]} <span className="text-zinc-500">✻</span></a>
         {showLinks && (
           <>
             <div className="hidden items-center gap-6 md:flex">
