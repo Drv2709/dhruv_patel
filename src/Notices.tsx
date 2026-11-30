@@ -65,7 +65,7 @@ export default function Notices() {
       <pre className="card whitespace-pre-wrap p-6 text-xs leading-relaxed text-zinc-400">{ISC}</pre>
 
       <p className="mt-14 text-sm leading-relaxed text-zinc-500">
-        Exact copyright lines are in each package's LICENSE file inside <code className="text-zinc-300">node_modules</code>. If you add or remove dependencies, update this page to match.
+
       </p>
     </main>
   );
