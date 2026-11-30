@@ -7,7 +7,7 @@ export const profile = {
   github: "https://github.com/Drv2709",
   linkedin: "https://www.linkedin.com/in/dhruv-patel-ba71892b3/",
   // Add your PDF at public/resume.pdf, then set this to "/resume.pdf" to turn the Resume links on.
-  resumeUrl: "",
+  resumeUrl: "/resume.pdf",
   // Add your photo at public/profile.jpg, then set this to "/profile.jpg".
   photoUrl: "/profile.jpeg",
   currently: "Personal Shopper, Real Canadian Superstore",
@@ -21,14 +21,20 @@ export const experience = [
     company: "Real Canadian Superstore (PCX)",
     date: "Sep 2025 - Present",
     location: "Regina, SK",
-    summary: "High-volume digital order fulfillment and inventory management in a fast-paced retail environment.",
+    summary:
+      "High-volume digital order fulfillment and inventory management in a fast-paced retail environment.",
     bullets: [
       "Fulfilled online grocery orders in a store handling about 190-240 orders and 6,500-9,000 items per day, using order management software and handheld scanners to keep the digital database in sync with physical inventory.",
       "Averaged 180-200 units per hour against a 100 units-per-hour target by applying algorithmic thinking to plan efficient pick routes and updating item locations in the system in real time.",
       "Debugged inventory discrepancies and out-of-stock errors in real time, using dynamic substitution logic to prevent failed orders.",
       "Prioritized high-volume order queues and logged thousands of daily SKU inputs while maintaining a low error rate.",
     ],
-    tags: ["Handheld Scanners", "Order Management Systems", "Inventory Databases", "RF Communication"],
+    tags: [
+      "Handheld Scanners",
+      "Order Management Systems",
+      "Inventory Databases",
+      "RF Communication",
+    ],
   },
 ];
 
