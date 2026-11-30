@@ -73,9 +73,9 @@ function Hero() {
     <section id="top" className="relative mx-auto grid max-w-page items-center gap-16 px-6 pb-24 pt-32 sm:px-8 sm:pb-36 sm:pt-44 lg:grid-cols-[1.5fr_1fr]">
       <div className="pointer-events-none absolute inset-x-0 -top-14 h-96 bg-[radial-gradient(ellipse_at_top,rgba(255,255,255,0.07),transparent_65%)]" />
       <div className="relative">
-        <h1 className="text-6xl font-bold lowercase leading-[0.95] tracking-tighter sm:text-7xl lg:text-8xl" aria-label={profile.name}>
+        <h1 className="text-6xl font-bold leading-[0.95] tracking-tighter sm:text-7xl lg:text-8xl" aria-label={profile.name}>
           <span className="block animate-rise">{profile.name.split(" ")[0]}</span>
-          <span className="block animate-rise [animation-delay:120ms]"><span className="text-zinc-600">✻</span> {profile.name.split(" ").slice(1).join(" ")}</span>
+          <span className="block animate-rise [animation-delay:120ms]">{profile.name.split(" ").slice(1).join(" ")}</span>
         </h1>
         <p className="mt-6 animate-rise [animation-delay:250ms] text-2xl font-medium tracking-tight text-zinc-300 sm:text-3xl">{profile.role}</p>
         <p className="mt-5 max-w-xl animate-rise [animation-delay:350ms] text-lg leading-relaxed text-zinc-400">{profile.bio}</p>
