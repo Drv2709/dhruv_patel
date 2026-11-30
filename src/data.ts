@@ -21,20 +21,14 @@ export const experience = [
     company: "Real Canadian Superstore (PCX)",
     date: "Sep 2025 - Present",
     location: "Regina, SK",
-    summary:
-      "High-volume digital order fulfillment and inventory management in a fast-paced retail environment.",
+    summary: "High-volume digital order fulfillment and inventory management in a fast-paced retail environment.",
     bullets: [
-      "Systems and data integrity: operated proprietary order management software and handheld scanners to process real-time digital orders, keeping the digital database and physical inventory in sync.",
-      "Optimization: applied algorithmic thinking to route picks through a complex store layout, minimizing pick times and meeting strict time limits.",
-      "Edge cases: debugged inventory discrepancies and out-of-stock errors in real time, using dynamic substitution logic to prevent failed orders.",
-      "High throughput: prioritized high-volume order queues and logged thousands of daily SKU inputs with a low error rate.",
+      "Fulfilled online grocery orders in a store handling about 190-240 orders and 6,500-9,000 items per day, using order management software and handheld scanners to keep the digital database in sync with physical inventory.",
+      "Averaged 180-200 units per hour against a 100 units-per-hour target by applying algorithmic thinking to plan efficient pick routes and updating item locations in the system in real time.",
+      "Debugged inventory discrepancies and out-of-stock errors in real time, using dynamic substitution logic to prevent failed orders.",
+      "Prioritized high-volume order queues and logged thousands of daily SKU inputs while maintaining a low error rate.",
     ],
-    tags: [
-      "Handheld Scanners",
-      "Order Management Systems",
-      "Inventory Databases",
-      "RF Communication",
-    ],
+    tags: ["Handheld Scanners", "Order Management Systems", "Inventory Databases", "RF Communication"],
   },
 ];
 
