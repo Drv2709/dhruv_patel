@@ -7,7 +7,7 @@ export const profile = {
   github: "https://github.com/Drv2709",
   linkedin: "https://www.linkedin.com/in/dhruv-patel-ba71892b3/",
   // Add your PDF at public/resume.pdf, then set this to "/resume.pdf" to turn the Resume links on.
-  resumeUrl: "/resume.pdf",
+  resumeUrl: "/Dhruv_Patel_Resume.pdf",
   // Add your photo at public/profile.jpg, then set this to "/profile.jpg".
   photoUrl: "/profile.jpeg",
   currently: "Personal Shopper, Real Canadian Superstore",
